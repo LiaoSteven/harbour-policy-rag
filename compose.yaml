@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-8071}:8000"
+    environment:
+      POLICY_DEMO: ${POLICY_DEMO:-1}
+      POLICY_OCR: ${POLICY_OCR:-1}
+      POLICY_OCR_LANGUAGE: ${POLICY_OCR_LANGUAGE:-eng+chi_tra}
+      POLICY_SIGNING_KEY: ${POLICY_SIGNING_KEY:-}
+      POLICY_STAFF_PASSWORD: ${POLICY_STAFF_PASSWORD:-}
+      POLICY_ANALYST_PASSWORD: ${POLICY_ANALYST_PASSWORD:-}
+      POLICY_LLM_MODEL: ${POLICY_LLM_MODEL:-}
+      POLICY_LLM_API_KEY: ${POLICY_LLM_API_KEY:-}
+      POLICY_LLM_BASE_URL: ${POLICY_LLM_BASE_URL:-https://api.openai.com/v1}
+    volumes:
+      - policy-data:/app/data
+volumes:
+  policy-data:

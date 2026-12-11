@@ -1,0 +1,343 @@
+{
+  "answerable_cases": 11,
+  "unanswerable_cases": 4,
+  "cutoff": 3,
+  "modes": {
+    "keyword": {
+      "metrics": {
+        "recall_at_3": 0.8182,
+        "mrr_at_3": 0.8182,
+        "grounded_answer_rate": 0.8182,
+        "abstention_rate": 1,
+        "ragas_id_context_recall_at_3": 0.8182
+      },
+      "cases": [
+        {
+          "case": "taxi",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-paraphrase",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-zh",
+          "rank_at_3": null,
+          "grounded_answer": false
+        },
+        {
+          "case": "meal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "deadline",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident-zh",
+          "rank_at_3": null,
+          "grounded_answer": false
+        },
+        {
+          "case": "encryption",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "vendor",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "disposal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "treasury",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        }
+      ],
+      "unanswerable": [
+        {
+          "case": "outside-domain",
+          "abstained": true
+        },
+        {
+          "case": "nearby-english",
+          "abstained": true
+        },
+        {
+          "case": "nearby-chinese",
+          "abstained": true
+        },
+        {
+          "case": "restricted",
+          "abstained": true
+        }
+      ]
+    },
+    "vector": {
+      "metrics": {
+        "recall_at_3": 1,
+        "mrr_at_3": 1.0,
+        "grounded_answer_rate": 1,
+        "abstention_rate": 1,
+        "ragas_id_context_recall_at_3": 1.0
+      },
+      "cases": [
+        {
+          "case": "taxi",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-paraphrase",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "meal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "deadline",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "encryption",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "vendor",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "disposal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "treasury",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        }
+      ],
+      "unanswerable": [
+        {
+          "case": "outside-domain",
+          "abstained": true
+        },
+        {
+          "case": "nearby-english",
+          "abstained": true
+        },
+        {
+          "case": "nearby-chinese",
+          "abstained": true
+        },
+        {
+          "case": "restricted",
+          "abstained": true
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "recall_at_3": 1,
+        "mrr_at_3": 1.0,
+        "grounded_answer_rate": 1,
+        "abstention_rate": 1,
+        "ragas_id_context_recall_at_3": 1.0
+      },
+      "cases": [
+        {
+          "case": "taxi",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-paraphrase",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "meal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "deadline",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "encryption",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "vendor",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "disposal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "treasury",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        }
+      ],
+      "unanswerable": [
+        {
+          "case": "outside-domain",
+          "abstained": true
+        },
+        {
+          "case": "nearby-english",
+          "abstained": true
+        },
+        {
+          "case": "nearby-chinese",
+          "abstained": true
+        },
+        {
+          "case": "restricted",
+          "abstained": true
+        }
+      ]
+    },
+    "reranked": {
+      "metrics": {
+        "recall_at_3": 1,
+        "mrr_at_3": 1.0,
+        "grounded_answer_rate": 1,
+        "abstention_rate": 1,
+        "ragas_id_context_recall_at_3": 1.0
+      },
+      "cases": [
+        {
+          "case": "taxi",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-paraphrase",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "taxi-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "meal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "deadline",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "incident-zh",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "encryption",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "vendor",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "disposal",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        },
+        {
+          "case": "treasury",
+          "rank_at_3": 1,
+          "grounded_answer": true
+        }
+      ],
+      "unanswerable": [
+        {
+          "case": "outside-domain",
+          "abstained": true
+        },
+        {
+          "case": "nearby-english",
+          "abstained": true
+        },
+        {
+          "case": "nearby-chinese",
+          "abstained": true
+        },
+        {
+          "case": "restricted",
+          "abstained": true
+        }
+      ]
+    }
+  }
+}

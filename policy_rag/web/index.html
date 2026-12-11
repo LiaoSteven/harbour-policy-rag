@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbour Policy RAG</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand"><span class="mark" aria-hidden="true">HP</span>Harbour Policy</div>
+      <div class="account" id="demo-control" hidden>
+        <label for="account">Demo account</label>
+        <select id="account"><option value="staff">Staff</option><option value="analyst">Analyst</option></select>
+      </div>
+    </div>
+  </header>
+  <main>
+    <h1>Policy workbench</h1>
+    <p class="intro">Ask about fictional company policies and inspect the evidence behind each answer.</p>
+    <form id="signin" hidden>
+      <input name="user" aria-label="Username" autocomplete="username" required>
+      <input name="password" aria-label="Password" type="password" autocomplete="current-password" required>
+      <button class="primary">Sign in</button>
+      <p class="status" id="signin-status" role="status"></p>
+    </form>
+    <div class="grid">
+        <section class="panel prompt-panel" aria-labelledby="question-label">
+          <form id="ask">
+            <label id="question-label" class="label" for="question">Your question</label>
+            <textarea id="question" rows="2" maxlength="500" minlength="4" required placeholder="Enter a policy question or choose an example."></textarea>
+            <div class="samples" aria-label="Example questions">
+              <button class="sample" type="button" data-question="What is the taxi reimbursement limit?">Taxi expenses</button>
+              <button class="sample" type="button" data-question="個人資料外洩要幾耐內通報？">中文提問</button>
+              <button class="sample" type="button" data-question="What is the Project Seaglass wire transfer threshold?">Restricted policy</button>
+            </div>
+            <div class="actions">
+              <div class="account">
+                <label for="mode">Retrieval</label>
+                <select id="mode"><option value="reranked">Hybrid + rerank</option><option value="hybrid">Hybrid</option><option value="keyword">BM25</option><option value="vector">Vector</option></select>
+              </div>
+              <button id="submit" class="primary" disabled>Find answer</button>
+            </div>
+            <p id="ask-status" class="status" role="status"></p>
+          </form>
+        </section>
+        <section class="panel answer-panel" aria-labelledby="answer-heading">
+          <div class="split"><h2 id="answer-heading">Answer</h2><span id="method" class="meta"></span></div>
+          <p id="submitted-question" class="subtitle" hidden></p>
+          <p id="answer" class="answer empty" aria-live="polite">Search the policy library to see an answer with sources.</p>
+        </section>
+        <aside class="panel evidence-panel" aria-labelledby="evidence-heading">
+          <h2 id="evidence-heading">Sources &amp; retrieval</h2>
+          <p id="empty-evidence" class="empty">Citations and search scores appear here.</p>
+          <ul id="citations" class="citations"></ul>
+          <details id="rank-wrap" hidden>
+            <summary>Candidate ranking</summary>
+            <ol id="ranking" class="ranking"></ol>
+          </details>
+        </aside>
+        <section class="panel library-panel" aria-labelledby="library">
+          <h2 id="library">Document library</h2>
+          <ul id="documents" class="documents"></ul>
+          <details id="upload-wrap" hidden>
+            <summary>Ingest a document</summary>
+            <form id="upload">
+              <div class="actions">
+                <input name="file" type="file" aria-label="Policy document" required accept=".md,.txt,.pdf,.docx">
+                <select name="scope" aria-label="Document access"><option value="staff">Staff access</option><option value="restricted">Restricted</option></select>
+                <button class="secondary">Ingest</button>
+              </div>
+              <p class="subtitle">PDF, DOCX, Markdown or TXT · 8 MiB maximum.</p>
+              <p class="status" id="upload-status" role="status"></p>
+            </form>
+          </details>
+        </section>
+    </div>
+  </main>
+</body>
+</html>
